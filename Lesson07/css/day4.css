@@ -1,0 +1,11 @@
+/* GameHub · Day 4: hover and transitions */
+:root { --accent-dark: #d97706; }                       /* STEP 1 */
+.btn-primary:hover { background-color: var(--accent-dark); }
+.btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }  /* STEP 2 */
+.btn { transition: background-color 0.2s, transform 0.2s; } /* STEP 3: on the base rule, so it eases both ways */
+.btn:hover { transform: translateY(-2px); }             /* STEP 4 */
+.card { transition: transform 0.2s, box-shadow 0.2s; }  /* STEP 5 */
+.card:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(0, 0, 0, 0.16); }
+.nav-links a { transition: color 0.2s; }                /* STEP 6 */
+.nav-links a:hover,
+.nav-links a:focus-visible { color: var(--accent); }

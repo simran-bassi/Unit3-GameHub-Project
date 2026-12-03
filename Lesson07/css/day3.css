@@ -1,4 +1,4 @@
-/* Day 3: feature cards */
+/* GameHub · Day 3: feature cards */
 .cards { display: flex; gap: 24px; flex-wrap: wrap; } /* STEP 1, STEP 4 */
 .card {
   background-color: #ffffff; /* STEP 2 */

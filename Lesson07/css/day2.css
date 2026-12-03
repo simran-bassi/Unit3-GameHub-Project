@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap");
+
+/* GameHub · Day 2 */
+:root { /* STEP 1 */
+  --bg: #f5f7fa;
+  --ink: #1f2933;
+  --primary: #1e3a8a;
+  --accent: #f59e0b;
+  --dark: #111827;
+  --font: "Poppins", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.6; color: var(--ink); background: var(--bg); font-family: var(--font); } /* STEP 2-3 */
+img { max-width: 100%; display: block; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.site-header { background-color: var(--dark); }
+.nav { display: flex; justify-content: space-between; align-items: center; padding-top: 16px; padding-bottom: 16px; }
+.nav-links { display: flex; gap: 24px; list-style: none; margin: 0; padding: 0; }
+.nav-links a { color: #ffffff; text-decoration: none; }
+.logo { color: #ffffff; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
+h1, h2, h3 { line-height: 1.2; } /* STEP 4 */
+h1 { font-size: 3rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.4rem; }
+.hero { min-height: 70vh; display: flex; align-items: center; text-align: center; background: linear-gradient(135deg, var(--primary), var(--dark)); color: #ffffff; } /* STEP 5 */
+.tagline { color: #e5e7eb; } /* STEP 6: light grey on a dark gradient, easy to read */
+.btn { display: inline-block; padding: 12px 28px; border: 2px solid transparent; border-radius: 8px; text-decoration: none; font-weight: 700; }
+.btn-primary { background-color: var(--accent); color: var(--dark); }
+.btn-secondary { border-color: #ffffff; color: #ffffff; }
+.hero-buttons { display: flex; justify-content: center; gap: 16px; }
