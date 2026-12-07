@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1f2933; background: #f5f7fa; }
+.container { max-width: 1100px; margin: 0 auto; padding-inline: 24px; }
+.site-header { background: #111827; color: white; padding-block: 16px; }
+.logo { font-size: 1.6rem; }
+main { padding-block: 20px; }
+h1 { margin: 0; color: #1e3a8a; }
+.card { background: white; border: 1px solid #cbd5e1; border-radius: 8px; }
+.card h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.card p { margin: 0; line-height: 1.45; }
+
+/* Add your Feature Cards rules below. */
+
+/* Find the one wrapper around all three cards. */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Find the individual card elements. */
+.card {
+    flex: 1 1 300px;
+}
+
+.card h2 {
+    padding: 12px;
+}
+
+.card p {
+    padding: 0 12px 12px;
+}
